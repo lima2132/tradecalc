@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tradecalc</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="video/bg.mp4" type="video/mp4" />
+  </video>
+  <div class="container">
+
+    <img class="cat-img animate__animated animate__backInDown" src="img/cat.png" alt="cat" />
+
+    <div class="wrapper">
+      <div class="block progress-block animate__animated animate__backInLeft">
+        <p class="block__title">Прогрессия</p>
+
+        <button class="clear-input_btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="input-title">Начальная сумма</span>
+        <input class="input input-first_sum" type="text" placeholder="" />
+        <span class="input-title">Прирост</span>
+        <input class="input input-pnl" type="text" placeholder="" />
+        <span class="input-title">Количество шагов</span>
+        <input class="input input-loop" type="text" placeholder="" />
+
+        <button class="button btn_progress" style="display: block">
+          Вычислить
+        </button>
+
+
+        <table class="result-table">
+          <thead>
+            <tr class="table-title">
+              <th class="table-step">Шаг</th>
+              <th>Начальная сумма</th>
+              <th>Прибыль</th>
+              <th>Итоговая сумма</th>
+              <th class="table-btn">
+                <button class="copy-btn">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+                <button class="close-btn">
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="table-body">
+            <!-- строки будут добавлены JavaScript'ом -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block active lot-block animate__animated animate__backInLeft">
+        <p class="block__title">Размер лота</p>
+
+        <button class="clear-input_btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="input-title">Процент</span>
+        <input class="input input-procent" type="text" />
+        <span class="input-title">Пот. прибыль</span>
+        <input class="input input-profit" type="text" />
+        <span class="input-title">Плечо</span>
+        <input class="input input-sholder" type="text" />
+
+        <button class="button lot-btn" style="display: block">
+          Вычислить
+        </button>
+
+        <div class="wrapper-lot_result">
+          <p class="text lot-marg_text lot">Лот - 100</p>
+          <p class="text lot-marg_text marg">Маржа - 100</p>
+        </div>
+      </div>
+
+      <div class="block  risk-block animate__animated animate__backInLeft">
+        <p class="block__title">Риск</p>
+
+        <button class="clear-input_btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="input-title">Процент до TP</span>
+        <input class="input input-procent_tp" type="text" />
+        <span class="input-title">Процент до SL</span>
+        <input class="input input-procent_sl" type="text" />
+        <span class="input-title">Баланс</span>
+        <input class="input input-balance" type="text" />
+
+        <button class="button risk-btn" style="display: block">
+          Вычислить
+        </button>
+
+        <div class="wrapper-risk">
+          <p class="text risk-lot"></p>
+          <p class="text risk-profit"></p>
+          <p class="text risk-loss"></p>
+        </div>
+      </div>
+      <div class="arrow-btn">
+        <button class="arrow-btn--left"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="arrow-btn--right"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="tyan-wrapper">
+    <img class="tyan-img1" src="img/tyan-1.png" alt="" />
+    <img class="tyan-img2" src="img/tyan-2.png" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
